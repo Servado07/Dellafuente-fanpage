@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="sources/dlfc_escudo.png" />
+    <title>Dellafuente ✡️</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Ms+Madi&display=swap");
+      @import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+      @import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+      @import url("https://fonts.googleapis.com/css2?family=Anek+Gurmukhi:wght@100..800&display=swap");
+      body {
+        background: linear-gradient(#0c273a, #b7ccd1);
+        min-height: 100vh;
+        background-repeat: no-repeat;
+        color: white;
+      }
+      h1 {
+        text-align: center;
+        font-family: "Ms Madi", Cambria, Cochin, Georgia, Times,
+          "Times New Roman", serif;
+        font-size: 150px;
+        vertical-align: top;
+      }
+      p {
+        text-align: center;
+        font-family: "Nunito";
+        font-weight: bold;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        font-family: sans-serif;
+        text-align: center;
+      }
+      td {
+        border: none;
+        padding: 20px;
+        text-align: center;
+        font-family: "Nunito";
+        font-size: 20px;
+      }
+      a {
+        color: inherit;
+      }
+      audio {
+        margin-top: 25px;
+        width: 500px;
+      }
+      video {
+        height: 500px;
+        width: 700px;
+        border-radius: 10px;
+        filter: drop-shadow(5px 5px 5px);
+      }
+      img {
+        transition: transform 0.3s ease-in-out, filter 0.3s ease-in-out;
+      }
+      img:hover {
+        filter: drop-shadow(5px 5px 5px);
+        transform: scale(1.05);
+      }
+      iframe {
+        height: 700px;
+        width: 70%;
+        margin-bottom: 50px;
+        filter: drop-shadow(5px 5px 5px);
+      }
+      #subtitulo {
+        text-align: center;
+        font-family: "Kanit";
+        font-size: 20px;
+        margin-top: -90px;
+        font-weight: normal;
+      }
+      #img_dlfc {
+        border-radius: 10px;
+        height: 600px;
+        width: 800;
+      }
+      #dlfc_logo {
+        height: 200px;
+        margin-top: 50px;
+      }
+      #img_cancion {
+        border-radius: 10px;
+      }
+      #top3 {
+        font-size: 25px;
+      }
+      #sharila {
+        font-family: "Ms Madi", Cambria, Cochin, Georgia, Times,
+          "Times New Roman", serif;
+        font-size: 50px;
+      }
+      #figo {
+        font-family: "Anek Gurmukhi";
+      }
+      .canciones {
+        height: 150px;
+        width: 150px;
+        border-radius: 10px;
+      }
+      .texto_canciones {
+        font-size: 25px;
+      }
+      .boton_inicio {
+        border: solid white;
+        border-radius: 10px;
+        padding: 5px;
+        text-decoration: none;
+        background-color: white;
+        color: black;
+        font-weight: bolder;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <table>
+        <tr>
+          <td colspan="4">
+            <h1 id="inicio">Dellafuente</h1>
+            <p id="subtitulo">"Música Folklórica Atemporal"</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" rowspan="5">
+            <img
+              src="https://assets-img.primaverasound.com/1400x0/psweb/0e7rftg640sl8v53ecnj_1671186200472.jpg"
+              alt=""
+              id="img_dlfc"
+            />
+          </td>
+          <td colspan="2">
+            Referente de la música urbana en España, Dellafuente ha reescrito
+            las reglas del género. Su estilo fusiona la contundencia del trap y
+            los ritmos latinos con la sensibilidad del flamenco, tejiendo un
+            puente único entre la tradición y la vanguardia. El resultado es un
+            sonido callejero pero sofisticado que, a través de unas letras
+            cargadas de realidad y costumbrismo, eleva la música de barrio a la
+            categoría de 'Música Folklórica Atemporal'. Una trascendencia que ha
+            reafirmado recientemente haciendo historia sobre el escenario,
+            rompiendo récords de asistencia al llenar dos estadios Metropolitano
+            y congregar a decenas de miles de personas en un evento masivo que
+            consagra su legado más allá de cualquier moda.
+          </td>
+        </tr>
+
+        <tr>
+          <td><strong>Nombre:</strong></td>
+          <td>Pablo Enoc Bayo</td>
+        </tr>
+        <tr>
+          <td><strong>Género musical:</strong></td>
+          <td>Urbano</td>
+        </tr>
+        <tr>
+          <td><strong>País:</strong></td>
+          <td>España, Granada</td>
+        </tr>
+        <tr>
+          <td><strong>Años activos:</strong></td>
+          <td>13 años</td>
+        </tr>
+
+        <tr>
+          <td colspan="2">
+            <img src="sources/dlfc_logo.png" alt="" id="dlfc_logo" />
+            <p id="top3">Top 3 canciones de Dellafuente</p>
+          </td>
+          <td colspan="2">
+            <h2 id="sharila">Sharila - Dellafuente</h2>
+            <img
+              src="https://m.media-amazon.com/images/I/51G0uuqOH-L._UXNaN_FMjpg_QL85_.jpg"
+              alt=""
+              id="img_cancion"
+            />
+            <br />
+            <audio controls>
+              <source src="sources/sharila-dellafuente.mp3" type="audio/mp3" />
+            </audio>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <img
+              src="https://www.mondosonoro.com/wp-content/uploads/2024/06/Dellafuente-Torii-Yama.jpg"
+              alt=""
+              class="canciones"
+            />
+          </td>
+          <td>
+            <a
+              href="https://www.youtube.com/watch?v=-fi-poRnEDY"
+              class="texto_canciones"
+              ><strong>13 Preguntas</strong></a
+            >
+          </td>
+          <td colspan="2" rowspan="3">
+            <h2 id="figo">Figo - Dellafuente, Morad (Videoclip oficial)</h2>
+            <video controls>
+              <source src="sources/DELLAFUENTE, Morad - Figo.mp4" type="video/mp4" />
+            </video>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <img
+              src="https://www.lahiguera.net/musicalia/artistas/dellafuente/disco/11794/dellafuente_milagro-portada.jpg"
+              alt=""
+              class="canciones"
+            />
+          </td>
+          <td>
+            <a
+              href="https://www.youtube.com/watch?v=IZ-alTk3m0w&t=4s"
+              class="texto_canciones"
+              ><strong>Sanuk Sabai Saduak</strong></a
+            >
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <img
+              src="https://m.media-amazon.com/images/I/41OXuo31QUL._UXNaN_FMjpg_QL85_.jpg"
+              alt=""
+              class="canciones"
+            />
+          </td>
+          <td>
+            <a
+              href="https://www.youtube.com/watch?v=GxczN_ziDGU&list=RDGxczN_ziDGU&start_radio=1"
+              class="texto_canciones"
+              ><strong>Consentía</strong></a
+            >
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="4">
+            <h2 id="figo">¡Escucha a Dellafuente en Spotify!</h2>
+            <iframe
+              data-testid="embed-iframe"
+              style="border-radius: 12px"
+              src="https://open.spotify.com/embed/artist/4bJh7sMPcVRiqe5jlnsWQV?utm_source=generator&theme=0"
+              width="100%"
+              height="352"
+              frameborder="0"
+              allowfullscreen=""
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              loading="lazy"
+            ></iframe>
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="4">
+            <a href="#inicio" class="boton_inicio">Vovler al inicio</a>
+          </td>
+        </tr>
+      </table>
+    </main>
+  </body>
+</html>
