@@ -1,11 +1,11 @@
 # 💻 Proyecto de Maquetación Front-end: Perfil Dellafuente
 
-### Asignatura: Lenguaje de Marcas y Sistemas de Gestión de la Información
+### Asignatura: Lenguaje de Marcas
 
 Este proyecto consiste en la creación de un perfil/ficha de artista para **Dellafuente** (Música Folklórica Atemporal), utilizando tecnologías básicas de la web para demostrar habilidades de estructuración y diseño.
 
 **🎯 Desafío Técnico Principal:**
-La maquetación del diseño completo, incluyendo texto, multimedia y datos biográficos, se ha realizado íntegramente dentro de una **única tabla HTML (`<table>`)**. Este enfoque se utilizó para demostrar el dominio del uso avanzado de elementos estructurales y su estilización moderna a través de CSS.
+La maquetación del diseño completo, incluyendo texto, multimedia y datos biográficos, se ha realizado íntegramente dentro de una **única tabla HTML (`<table>`)**. Este enfoque se utilizó para demostrar el dominio del uso avanzado de elementos estructurales y su estilización moderna a través de CSS, desarrollando una página web sencilla.
 
 ---
 
